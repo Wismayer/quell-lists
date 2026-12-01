@@ -1,27 +1,27 @@
 {
-  "builtAt" : "2026-11-28T12:41:46Z",
+  "builtAt" : "2026-12-01T22:12:38Z",
   "shards" : [
     {
       "displayName" : "Ads (EasyList)",
       "name" : "ads",
-      "ruleCount" : 60749,
-      "sha256" : "2fee331c6337aaa346c5ddbef50e0c39d7ea199df87668d482a3f620217ac15b",
-      "url" : "20261128124143\/ads.json"
+      "ruleCount" : 60935,
+      "sha256" : "7bfbec7153850c693fa6e9a8ef45b653b79112879779ae6cc067c7823f5cce76",
+      "url" : "20261201221236\/ads.json"
     },
     {
       "displayName" : "Trackers (EasyPrivacy)",
       "name" : "privacy",
-      "ruleCount" : 56877,
-      "sha256" : "b78659b9a44b442be437c142d521bc2fee4976d442d25484af0e3ca2303fcb8a",
-      "url" : "20261128124143\/privacy.json"
+      "ruleCount" : 56888,
+      "sha256" : "12aceffdae1f366cbecf8045b16a5ae257400470be77f7c352494af70f3fd9b5",
+      "url" : "20261201221236\/privacy.json"
     },
     {
       "displayName" : "Cookie Banners (EasyList Cookie)",
       "name" : "annoyances",
-      "ruleCount" : 9564,
-      "sha256" : "e318a28bc7f57a00142dbe97776bb9a99c8edf97c95a1a0bcfef589cb91b7c19",
-      "url" : "20261128124143\/annoyances.json"
+      "ruleCount" : 9569,
+      "sha256" : "324c07a0d1e104c99ddef95f947902e8ca4d46e1eff6018c1d74d3b27d228c0e",
+      "url" : "20261201221236\/annoyances.json"
     }
   ],
-  "version" : "20261128124143"
+  "version" : "20261201221236"
 }
